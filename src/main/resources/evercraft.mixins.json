@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "espitzer.planesofeverquest.mixin",
+	"package": "espitzer.evercraft.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ExampleMixin"

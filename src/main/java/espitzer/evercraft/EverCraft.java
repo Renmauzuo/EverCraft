@@ -1,12 +1,12 @@
-package espitzer.planesofeverquest;
+package espitzer.evercraft;
 
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class PlanesOfEverQuest implements ModInitializer {
-	public static final String MOD_ID = "planes-of-everquest";
+public class EverCraft implements ModInitializer {
+	public static final String MOD_ID = "evercraft";
 
 	// This logger is used to write text to the console and the log file.
 	// It is considered best practice to use your mod id as the logger's name.
@@ -20,5 +20,6 @@ public class PlanesOfEverQuest implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
-	}
+        ModItems.initialize();
+    }
 }

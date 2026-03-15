@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "planes-of-everquest",
+	"id": "evercraft",
 	"version": "${version}",
-	"name": "Planes of EverQuest",
+	"name": "EverCraft",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -12,15 +12,15 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/planes-of-everquest/icon.png",
+	"icon": "assets/evercraft/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"espitzer.planesofeverquest.PlanesOfEverQuest"
+			"espitzer.evercraft.EverCraft"
 		]
 	},
 	"mixins": [
-		"planes-of-everquest.mixins.json"
+		"evercraft.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.18.4",
